@@ -7,6 +7,7 @@
   <a href="https://www.linkedin.com/in/rick-jefferson-314998235"><img src="https://img.shields.io/badge/LinkedIn-Rick%20Jefferson-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://twitter.com/ricksolutions1"><img src="https://img.shields.io/badge/X-@ricksolutions1-0F172A?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
   <a href="mailto:support@rjbusinesssolutions.org"><img src="https://img.shields.io/badge/Contact-support@rjbusinesssolutions.org-1E3A8A?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email" /></a>
+  <a href="https://orcid.org/0009-0002-6465-9747"><img src="https://img.shields.io/badge/ORCID-0009--0002--6465--9747-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" /></a>
   <a href="./CAPABILITY-STATEMENT.md"><img src="https://img.shields.io/badge/GovCon%20%26%20Grants-Capability%20Statement-C5A059?style=for-the-badge&logo=readthedocs&logoColor=0A0B0E" alt="Capability Statement" /></a>
 </p>
 

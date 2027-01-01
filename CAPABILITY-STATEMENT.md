@@ -2,6 +2,7 @@
 
 **Organization:** RJ Business Solutions  
 **Principal:** Rick Jefferson — Founder & Chief Systems Architect  
+**ORCID iD:** https://orcid.org/0009-0002-6465-9747  
 **Location:** 1342 NM 333, Tijeras, New Mexico 87059, USA  
 **Website:** https://rjbusinesssolutions.org  
 **Contracting & Grant Inquiries:** support@rjbusinesssolutions.org  
