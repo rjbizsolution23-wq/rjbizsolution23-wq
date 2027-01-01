@@ -39,6 +39,7 @@ We combine rapid modern software delivery (Cloudflare Edge, TypeScript, Python, 
 
 ## 4. Public Technical Portfolio
 
+- `rj-model-router-mcp` — Free-First multi-provider AI model router, circuit breaker, hard Cost Guard & FastMCP server (`Python`, `Apache-2.0`)
 - `blood-knowledge-base` — Systems programming knowledge engine & FastMCP server (`Python`)
 
 *Additional open-source engineering repositories are being prepared for public release. Private enterprise repositories, architecture briefings, and live staging demonstrations are available upon request for qualified contracting officers, grant reviewers, and enterprise stakeholders.*

@@ -45,6 +45,7 @@ Led by **Rick Jefferson** (Founder & Chief Systems Architect), our engineering p
 
 | Repository | Stack | Focus |
 |---|---|---|
+| **[`rj-model-router-mcp`](https://github.com/rjbizsolution23-wq/rj-model-router-mcp)** | Python · FastMCP · FastAPI | Free-First multi-provider AI model router, circuit breaker, hard Cost Guard, and 5-tool FastMCP server (`Apache-2.0` + CLA). |
 | **[`blood-knowledge-base`](https://github.com/rjbizsolution23-wq/blood-knowledge-base)** | Python · SQLite FTS5 · FastMCP | Systems programming language knowledge base, 15 verified CS papers, 6-week mastery curriculum, and FastMCP intelligence server. |
 
 *Additional flagship open-source developer tools, MCP servers, and Cloudflare edge frameworks are actively being curated for public release. Proprietary enterprise platforms and client deployments are maintained in private repositories and available for authorized technical review under NDA.*
