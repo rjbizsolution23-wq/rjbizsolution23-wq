@@ -46,6 +46,7 @@ Led by **Rick Jefferson** (Founder & Chief Systems Architect), our engineering p
 
 | Repository | Stack | Focus & Permanent DOI |
 |---|---|---|
+| **[`rj-docsign`](https://github.com/rjbizsolution23-wq/rj-docsign)** | TypeScript · Cloudflare Workers · D1/R2 | Self-hostable cryptographic e-signature vault, 33 legal templates, embeddable JS SDK & SHA-256/HMAC seals (`AGPL-3.0` + Commercial + CLA). |
 | **[`blood-knowledge-base`](https://github.com/rjbizsolution23-wq/blood-knowledge-base)** | Python · SQLite FTS5 · FastMCP | Systems programming language knowledge base, 15 verified CS papers, 6-week mastery curriculum, and 8-tool FastMCP server. [![DOI](https://zenodo.org/badge/github/1517254226.svg)](https://doi.org/10.5281/zenodo.25872037) |
 | **[`rj-model-router-mcp`](https://github.com/rjbizsolution23-wq/rj-model-router-mcp)** | Python · FastMCP · FastAPI | Free-First multi-provider AI model router, circuit breaker, hard Cost Guard, and 5-tool FastMCP server (`Apache-2.0` + CLA). [![DOI](https://zenodo.org/badge/github/1520728654.svg)](https://doi.org/10.5281/zenodo.25872039) |
 
