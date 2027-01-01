@@ -38,8 +38,9 @@ We combine rapid modern software delivery (Cloudflare Edge, TypeScript, Python, 
 - **Evidence-Before-Assertion:** Every milestone ships with reproducible build instructions, automated test output, architecture decision records (ADRs), and clear scope boundaries.
 - **Low-Overhead Edge Economics:** Cloudflare-first serverless design delivers low latency and predictable operating costs suitable for grant budgets and fixed-price contracts.
 
-## 4. Public Technical Portfolio (Citable Software Artifacts)
+## 4. Public Technical Portfolio (Citable Software & Preprint Artifacts)
 
+- **Technical Preprint Paper (CC BY 4.0):** *Grounded Local Retrieval for Pre-Alpha Systems Languages: A Commit-Pinned SQLite FTS5 and FastMCP Knowledge Architecture for Blood* (Jan 2027) · **DOI:** https://doi.org/10.5281/zenodo.25881733
 - `blood-knowledge-base` — Systems programming knowledge engine & 8-tool FastMCP server (`Python`, `MIT`) · **DOI:** https://doi.org/10.5281/zenodo.25872037
 - `rj-model-router-mcp` — Free-First multi-provider AI model router, circuit breaker, hard Cost Guard & 5-tool FastMCP server (`Python`, `Apache-2.0`) · **DOI:** https://doi.org/10.5281/zenodo.25872039
 
