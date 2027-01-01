@@ -38,10 +38,10 @@ We combine rapid modern software delivery (Cloudflare Edge, TypeScript, Python, 
 - **Evidence-Before-Assertion:** Every milestone ships with reproducible build instructions, automated test output, architecture decision records (ADRs), and clear scope boundaries.
 - **Low-Overhead Edge Economics:** Cloudflare-first serverless design delivers low latency and predictable operating costs suitable for grant budgets and fixed-price contracts.
 
-## 4. Public Technical Portfolio
+## 4. Public Technical Portfolio (Citable Software Artifacts)
 
-- `rj-model-router-mcp` — Free-First multi-provider AI model router, circuit breaker, hard Cost Guard & FastMCP server (`Python`, `Apache-2.0`)
-- `blood-knowledge-base` — Systems programming knowledge engine & FastMCP server (`Python`)
+- `blood-knowledge-base` — Systems programming knowledge engine & 8-tool FastMCP server (`Python`, `MIT`) · **DOI:** https://doi.org/10.5281/zenodo.25872037
+- `rj-model-router-mcp` — Free-First multi-provider AI model router, circuit breaker, hard Cost Guard & 5-tool FastMCP server (`Python`, `Apache-2.0`) · **DOI:** https://doi.org/10.5281/zenodo.25872039
 
 *Additional open-source engineering repositories are being prepared for public release. Private enterprise repositories, architecture briefings, and live staging demonstrations are available upon request for qualified contracting officers, grant reviewers, and enterprise stakeholders.*
 

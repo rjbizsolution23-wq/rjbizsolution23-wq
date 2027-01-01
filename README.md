@@ -44,10 +44,10 @@ Led by **Rick Jefferson** (Founder & Chief Systems Architect), our engineering p
 
 ## Featured Public Repositories
 
-| Repository | Stack | Focus |
+| Repository | Stack | Focus & Permanent DOI |
 |---|---|---|
-| **[`blood-knowledge-base`](https://github.com/rjbizsolution23-wq/blood-knowledge-base)** | Python · SQLite FTS5 · FastMCP | Systems programming language knowledge base, 15 verified CS papers, 6-week mastery curriculum, and 8-tool FastMCP intelligence server (`v1.0.0`). |
-| **[`rj-model-router-mcp`](https://github.com/rjbizsolution23-wq/rj-model-router-mcp)** | Python · FastMCP · FastAPI | Free-First multi-provider AI model router, circuit breaker, hard Cost Guard, and 5-tool FastMCP server (`Apache-2.0` + CLA, `v1.0.0`). |
+| **[`blood-knowledge-base`](https://github.com/rjbizsolution23-wq/blood-knowledge-base)** | Python · SQLite FTS5 · FastMCP | Systems programming language knowledge base, 15 verified CS papers, 6-week mastery curriculum, and 8-tool FastMCP server. [![DOI](https://zenodo.org/badge/github/1517254226.svg)](https://doi.org/10.5281/zenodo.25872037) |
+| **[`rj-model-router-mcp`](https://github.com/rjbizsolution23-wq/rj-model-router-mcp)** | Python · FastMCP · FastAPI | Free-First multi-provider AI model router, circuit breaker, hard Cost Guard, and 5-tool FastMCP server (`Apache-2.0` + CLA). [![DOI](https://zenodo.org/badge/github/1520728654.svg)](https://doi.org/10.5281/zenodo.25872039) |
 
 *Additional flagship open-source developer tools, MCP servers, and Cloudflare edge frameworks are actively being curated for public release. Proprietary enterprise platforms and client deployments are maintained in private repositories and available for authorized technical review under NDA.*
 
