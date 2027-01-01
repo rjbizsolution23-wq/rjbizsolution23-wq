@@ -41,7 +41,7 @@ We combine rapid modern software delivery (Cloudflare Edge, TypeScript, Python, 
 ## 4. Public Technical Portfolio (Citable Software & Preprint Artifacts)
 
 - **Technical Preprint Paper (CC BY 4.0):** *Grounded Local Retrieval for Pre-Alpha Systems Languages: A Commit-Pinned SQLite FTS5 and FastMCP Knowledge Architecture for Blood* (Jan 2027) · **DOI:** https://doi.org/10.5281/zenodo.25881733
-- `rj-docsign` — Self-hostable cryptographic e-signature vault, 33 legal templates & SHA-256/HMAC audit trail on Cloudflare Edge (`TypeScript`, `AGPL-3.0` + Commercial) · https://github.com/rjbizsolution23-wq/rj-docsign
+- `rj-docsign` — Self-hostable cryptographic e-signature vault, 33 legal templates & SHA-256/HMAC audit trail on Cloudflare Edge (`TypeScript`, `AGPL-3.0` + Commercial) · **DOI:** https://doi.org/10.5281/zenodo.25883084
 - `blood-knowledge-base` — Systems programming knowledge engine & 8-tool FastMCP server (`Python`, `MIT`) · **DOI:** https://doi.org/10.5281/zenodo.25872037
 - `rj-model-router-mcp` — Free-First multi-provider AI model router, circuit breaker, hard Cost Guard & 5-tool FastMCP server (`Python`, `Apache-2.0`) · **DOI:** https://doi.org/10.5281/zenodo.25872039
 
