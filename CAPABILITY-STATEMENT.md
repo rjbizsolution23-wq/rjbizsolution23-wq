@@ -40,12 +40,8 @@ We combine rapid modern software delivery (Cloudflare Edge, TypeScript, Python, 
 ## 4. Public Technical Portfolio
 
 - `blood-knowledge-base` — Systems programming knowledge engine & FastMCP server (`Python`)
-- `contracting-preacher` — Federal contracting advisory web platform (`TypeScript`)
-- `creditplug-funding-brain` — Fact-checked underwriting & funding intelligence MCP server (`TypeScript`)
-- `matt-pocock-agent-brain` — Software architecture knowledge engine & 7-tool FastMCP server (`Python`)
-- `rj-sovereign-visual-studio` — Edge 3D video reconstruction engine with open-weights AI (`TypeScript`)
 
-*Private enterprise repositories, architecture briefings, and live staging demonstrations are available upon request for qualified contracting officers, grant reviewers, and enterprise stakeholders.*
+*Additional open-source engineering repositories are being prepared for public release. Private enterprise repositories, architecture briefings, and live staging demonstrations are available upon request for qualified contracting officers, grant reviewers, and enterprise stakeholders.*
 
 ## 5. Engagement & Procurement
 

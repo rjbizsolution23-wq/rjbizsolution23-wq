@@ -46,12 +46,8 @@ Led by **Rick Jefferson** (Founder & Chief Systems Architect), our engineering p
 | Repository | Stack | Focus |
 |---|---|---|
 | **[`blood-knowledge-base`](https://github.com/rjbizsolution23-wq/blood-knowledge-base)** | Python · SQLite FTS5 · FastMCP | Systems programming language knowledge base, 15 verified CS papers, 6-week mastery curriculum, and FastMCP intelligence server. |
-| **[`contracting-preacher`](https://github.com/rjbizsolution23-wq/contracting-preacher)** | TypeScript · Web Platform | Federal contracting consultant digital platform and lead-capture architecture engineered by RJ Business Solutions. |
-| **[`creditplug-funding-brain`](https://github.com/rjbizsolution23-wq/creditplug-funding-brain)** | TypeScript · MCP · Agent Brain | Fact-checked business funding, SBA/disclosure audit, and underwriting intelligence server with MCP tools and CRM bridge. |
-| **[`matt-pocock-agent-brain`](https://github.com/rjbizsolution23-wq/matt-pocock-agent-brain)** | Python · FastMCP · FTS5 | Strategic software engineering knowledge engine with DDD glossary, ADRs, executable workflows, and 7-tool FastMCP server. |
-| **[`rj-sovereign-visual-studio`](https://github.com/rjbizsolution23-wq/rj-sovereign-visual-studio)** | TypeScript · Cloudflare Edge | Autonomous 3D video reconstruction and inverse simulation engine running on Cloudflare Edge with open-weights AI. |
 
-*Additional proprietary enterprise platforms, multi-tenant SaaS systems, and client deployments are maintained in private repositories and available for authorized technical review under NDA.*
+*Additional flagship open-source developer tools, MCP servers, and Cloudflare edge frameworks are actively being curated for public release. Proprietary enterprise platforms and client deployments are maintained in private repositories and available for authorized technical review under NDA.*
 
 ---
 
